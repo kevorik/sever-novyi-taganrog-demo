@@ -336,7 +336,7 @@ function setUpScroll() {
       reveal.unobserve(entry.target);
     }
   },{threshold:.12});
-  for (const el of $$('.room-grid,.atlas')) reveal.observe(el);
+  for (const el of $$('.room-grid,.reviews-layout,.atlas')) reveal.observe(el);
 }
 
 // A small change of viewpoint follows a mouse only while it is over the cover.
